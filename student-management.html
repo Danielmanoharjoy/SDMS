@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Management</title>
+
+<link rel="stylesheet" href="student-management.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+ <!-- 🔹 TOP NAVBAR -->
+<header class="top-navbar">
+
+  <div class="nav-left">
+    <i class="fa-solid fa-database"></i>
+    <h2>Student Database Management</h2>
+  </div>
+
+  <div class="nav-right">
+    <a href="index.html" class="home-btn">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+</header>
+
+  <!-- 🔹 CONTENT -->
+  <main class="content">
+
+    <header class="content-header">
+      <h1><i class="fa-solid fa-users"></i> Student Management</h1>
+      <p>Manage students, attendance and marks</p>
+    </header>
+
+    <!-- 🔹 MAIN CARD -->
+    <div class="form-card">
+
+      <!-- TOP SECTION -->
+      <div class="top-row">
+
+        <div class="total-box">
+          <h3>Total Strength</h3>
+          <span id="totalStudents">0</span>
+        </div>
+
+        <div class="select-box">
+          <label>Select Class</label>
+          <select id="classSelect" onchange="filterStudents()">
+            <option value="">-- Select Class --</option>
+            <option value="1">Class 1</option>
+            <option value="2">Class 2</option>
+            <option value="3">Class 3</option>
+            <option value="4">Class 4</option>
+            <option value="5">Class 5</option>
+            <option value="6">Class 6</option>
+            <option value="7">Class 7</option>
+            <option value="8">Class 8</option>
+            <option value="9">Class 9</option>
+            <option value="10">Class 10</option>
+          </select>
+        </div>
+
+      </div>
+
+      <!-- 🔹 ACTION CARDS -->
+      <div id="cardsSection" class="cards">
+
+        <a href="application.html" class="card">
+          <i class="fa fa-user-plus"></i>
+          <h3>Add Student</h3>
+          <p>Add new student details</p>
+        </a>
+
+        <a href="attendance.html" class="card">
+        <i class="fa fa-calendar-check"></i>
+        <h3>Attendance</h3>
+        <p>Track daily attendance</p>
+        </a>
+
+        <a href="marks.html" class="card">
+          <i class="fa fa-chart-line"></i>
+          <h3>Marks</h3>
+          <p>Manage performance</p>
+        </a>
+
+      </div>
+
+      <!-- 🔹 TABLE -->
+      <div id="tableSection" class="table-box">
+        <table>
+          <thead>
+            <tr>
+              <th>S.No</th>
+              <th>Roll No</th>
+              <th>Name</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="studentTable"></tbody>
+        </table>
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+<script src="student-management.js"></script>
+</body>
+</html>

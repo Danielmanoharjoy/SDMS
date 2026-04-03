@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Teacher</title>
+
+<link rel="stylesheet" href="add-teacher.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- 🔹 SIDEBAR -->
+  <div class="sidebar">
+    <h3>Sections</h3>
+
+    <button onclick="scrollToSection('personal')">
+      <i class="fa fa-user"></i> Personal
+    </button>
+
+    <button onclick="scrollToSection('contact')">
+      <i class="fa fa-phone"></i> Contact
+    </button>
+
+    <button onclick="scrollToSection('qualification')">
+      <i class="fa fa-graduation-cap"></i> Qualification
+    </button>
+
+    <a href="teachers.html" class="back-btn">
+      <i class="fa fa-arrow-left"></i> Back
+    </a>
+  </div>
+
+  <!-- 🔹 FORM -->
+  <div class="form-area">
+    <h2><i class="fa fa-user-plus"></i> Add Teacher</h2>
+
+    <form id="teacherForm">
+
+      <!-- PERSONAL -->
+      <div id="personal" class="section">
+        <h3>Personal Details</h3>
+
+        <div class="form-grid">
+
+          <div class="input-group">
+            <i class="fa fa-user"></i>
+            <input type="text" id="fname" name="fname" placeholder="First Name" required>
+          </div>
+
+          <div class="input-group">
+            <i class="fa fa-user"></i>
+            <input type="text" name="mname" placeholder="Middle Name">
+          </div>
+
+          <div class="input-group">
+            <i class="fa fa-user"></i>
+            <input type="text" id="lname" name="lname" placeholder="Last Name" required>
+          </div>
+
+          <div class="input-group">
+            <i class="fa fa-calendar"></i>
+            <input type="date" name="dob" required>
+          </div>
+
+          <div class="input-group">
+            <i class="fa fa-venus-mars"></i>
+            <select name="gender" required>
+              <option value="">Gender</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <i class="fa fa-language"></i>
+            <input type="text" name="motherTongue" placeholder="Mother Tongue">
+          </div>
+
+          <div class="input-group">
+            <i class="fa fa-church"></i>
+            <input type="text" name="religion" placeholder="Religion">
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CONTACT -->
+      <div id="contact" class="section">
+        <h3>Contact Details</h3>
+
+        <div class="form-grid">
+
+          <div class="input-group full">
+            <i class="fa fa-map"></i>
+            <textarea name="address" placeholder="Address"></textarea>
+          </div>
+
+          <div class="input-group">
+            <i class="fa fa-envelope"></i>
+            <input type="email" id="email" name="email" placeholder="Email">
+          </div>
+
+          <div class="input-group">
+            <i class="fa fa-phone"></i>
+            <input type="tel" id="phone" name="phone" placeholder="Phone">
+          </div>
+
+        </div>
+      </div>
+
+      <!-- QUALIFICATION -->
+      <div id="qualification" class="section">
+        <h3>Qualification</h3>
+
+        <div class="form-grid">
+
+          <div class="input-group">
+            <i class="fa fa-graduation-cap"></i>
+            <select name="qualification">
+              <option value="">Highest Qualification</option>
+              <option value="Higher Secondary">Higher Secondary</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Bachelor Degree / B.Tech">Bachelor Degree / B.Tech</option>
+              <option value="B.Ed">B.Ed</option>
+              <option value="Masters">Masters</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <i class="fa fa-book"></i>
+            <select name="subject">
+              <option value="">Teaching Subject</option>
+              <option value="Telugu">Telugu</option>
+              <option value="Hindi">Hindi</option>
+              <option value="English">English</option>
+              <option value="Maths">Maths</option>
+              <option value="Physics">Physics</option>
+              <option value="Biology">Biology</option>
+              <option value="Social">Social</option>
+            </select>
+          </div>
+
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit</button>
+
+    </form>
+  </div>
+
+</div>
+
+<script src="add-teacher.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teacher Management</title>
+
+  <link rel="stylesheet" href="teachers.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <section class="teacher-page">
+    <div class="teacher-panel">
+
+      <!-- 🔹 EDIT BUTTON -->
+      <button class="edit-btn" onclick="toggleTable()">
+        <i class="fa fa-pen"></i> Edit
+      </button>
+
+      <!-- HEADER -->
+      <div class="teacher-panel__header">
+        <div class="teacher-panel__icon">
+          <i class="fa-solid fa-chalkboard-user"></i>
+        </div>
+        <div>
+          <h2>Teacher Management</h2>
+          <p>Select a module to manage teachers.</p>
+        </div>
+      </div>
+
+      <!-- CARDS -->
+      <div class="teacher-grid">
+
+        <a class="teacher-card teacher-card--add" href="add-teacher.html">
+          <div class="teacher-card__icon">
+            <i class="fa-solid fa-user-plus"></i>
+          </div>
+          <div class="teacher-card__title">Add Teacher</div>
+          <div class="teacher-card__desc">
+            Add new teacher profiles.
+          </div>
+        </a>
+
+        <a class="teacher-card teacher-card--attendance" href="teacher-attendance.html">
+          <div class="teacher-card__icon">
+            <i class="fa-solid fa-user-check"></i>
+          </div>
+          <div class="teacher-card__title">Teacher Attendance</div>
+          <div class="teacher-card__desc">
+            Manage attendance.
+          </div>
+        </a>
+
+      </div>
+
+      <!-- 🔹 TEACHER TABLE -->
+      <div id="teacherTable" class="teacher-table-container" style="display:none;">
+        <h3>Teacher List</h3>
+
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Subject</th>
+              <th>Phone</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+
+          <tbody id="teacherBody">
+            <!-- Dynamic Data -->
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- JS -->
+  <script src="teachers.js"></script>
+
+</body>
+</html>
